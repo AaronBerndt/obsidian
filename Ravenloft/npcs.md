@@ -68,6 +68,8 @@ The priests of Ezra at the [[MotherOfTearsCathedral|cathedral]] weep constantly 
 ### The Coven of Three Odd Gables [VRGtR]
 Green hags at the edge of the city. They help poor folk "rise" into high society, and every deal has a cruel catch.
 
+- **Thimba, the Ivory Witch** [Homebrew]: One of the fairy godmothers of [[ThreeOddGables|Three Odd Gables]]. She likes collecting bones.
+
 ### The Red Widow's Performers [VRGtR]
 Shapeshifters (rumoured to include **giant spiders**) work the [[RedWidowTheater|Red Widow Theater]] and lure patrons away.
 
