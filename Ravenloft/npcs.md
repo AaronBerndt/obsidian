@@ -75,5 +75,3 @@ Shapeshifters (rumoured to include **giant spiders**) work the [[RedWidowTheater
 
 ### The Ash-men of La Cendrée [Homebrew]
 Undead who sweep up the dust of the Red Death's and Duchess' victims 
-
-

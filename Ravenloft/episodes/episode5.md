@@ -2,7 +2,9 @@
 id: ravenloft_episode5
 aliases:
   - episode5
-tags: [ravenloft, dementlieu]
+tags:
+  - ravenloft
+  - dementlieu
 ---
 
 # Episode 5: 
@@ -10,16 +12,14 @@ tags: [ravenloft, dementlieu]
 ## Strong Start
 -
 
-## Masks
--
-
-## The Season
-- **Invitation progress**:
-- **This session's event**:
-- **The MacGuffin**:
-
 ## Scenes
--
+- Crimson talked to the Thimba about 
+- Grayson looked into the dead "Hound" and found it was mostly artifcual 
+- Gordan goes to take the blood to the Forensic Serologist
+- Gordan talks to Captain Light about him saving his daughter and about a potional promotion in the Force.
+- Go 
+- Standor is finishing up a session with one of his clients and talks tea 
+- The party finds a way to follow "The Duke" into the Undercity to see his "Wife"
 
 ## Locations
 -
@@ -28,17 +28,7 @@ tags: [ravenloft, dementlieu]
 -
 
 ## Secrets and Clues
--
-
-## Encounters
--
-
-## Midnight
--
-
-## Appearances
-- **Who's suspicious**:
-- **Red Death's attention**:
+- 
 
 ## Rewards & Favors
 -
